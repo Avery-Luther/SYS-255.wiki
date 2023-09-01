@@ -1,0 +1,1 @@
+In lab 1 we were assigned to set up our firewall and workstation virtual machines. Both VMs had their operating systems installed and just needed to be configured. For our firewalls we are using pfSense community addition an open source operating system for routers and firewalls based on FreeBSD. The workstation runs Windows 10. 
