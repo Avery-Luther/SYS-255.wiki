@@ -1,4 +1,4 @@
-pfSense is an open-source operating system for firewalls and routers based on free BSD. We use this operating system in our labs on the firewall Virtual Machine.
+PfSense is an open-source operating system for firewalls and routers based on free BSD. We use this operating system in our labs on the firewall Virtual Machine.
 
 # CLI
 The command line interface is used for initial configuration of the firewall. Once the Windows 10 system is on the network the web GUI can be used for further configuration.
