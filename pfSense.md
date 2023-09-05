@@ -19,4 +19,4 @@ Access it through a browser on a system that is on the same LAN as the firewall 
 The system Wizard is what opens on first logging into the GUI. It will display all of the commonly changed settings when first configuring a firewall. The important ones to change are your hostname, domain, DNS server, [[RFC1918]], and root password.
 
 # Sources
-Learn About the pfSense Project. https://www.pfsense.org/about-pfsense/. Accessed 5 Sept. 2023.
+pfSesns Overview. https://www.pfsense.org/about-pfsense/. Accessed 5 Sept. 2023.
