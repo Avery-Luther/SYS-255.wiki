@@ -15,3 +15,6 @@ Select the Virtual Machine that you want to configure. Right click it then click
 
 ## Viewing an Interfaces MAC Address
 Select the Virtual Machine that you want to configure. Right click it then click Edit Settings. In the new window, find your network interface card. To see the interface's MAC address click the Network adapter's name. At the bottom of this menu, the MAC address is listed.
+
+# Sources
+“What Is VMware vSphere? | Definition from TechTarget.” SearchVMware, https://www.techtarget.com/searchvmware/definition/VMware-vSphere. Accessed 5 Sept. 2023.
