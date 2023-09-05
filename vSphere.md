@@ -1,4 +1,4 @@
-vSphere is the virtualization solution that we use for our labs in class. 
+vSphere is the virtualization suite that we use for our labs in class. It is a Collection of VMware's products including the ESXi Hypervisor and vCenter for remote management.
 # Accessing vSphere For Labs 
 On the Champlain network, go to vcenter02.cyber.local and use your cyber.local credentials. Your VMs are on the second tab from the left in the far left panel.
 
