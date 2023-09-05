@@ -3,7 +3,7 @@ In lab 1 we were assigned to set up our firewall and workstation virtual machine
 In order to finish this lab I had to do the following steps:
 1. [[ Connect the firewall to both my LAN and the WAN in vSphere| vSphere##Assigning Network Interfaces]] 
 2. [[ Power on the firewall | vSphere#Powering a Virtual Machine On and Off]]
-3. [[ Assign the LAN and WAN interfaces in pfSense | pfSesnse##Assigning interfaces]]
+3. [[ Assign the LAN and WAN interfaces in pfSense | pfSense##Assigning interfaces]]
 4. [[ Assign IP addresses for both interfaces and an upstream gateway in pfSense | pfSense##Assigning IP Addresses]]
 5. [[ Connect the Windows 10 workstation to the LAN in vSphere | vSphere##Assigning Network Interfaces]]
 6. [[ Power on the Windows 10 VM | vSphere#Powering a Virtual Machine On and Off]]
