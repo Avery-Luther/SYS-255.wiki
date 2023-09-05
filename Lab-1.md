@@ -1,1 +1,13 @@
 In lab 1 we were assigned to set up our firewall and workstation virtual machines. Both VMs had their operating systems installed and just needed to be configured. For our firewalls we are using pfSense community addition an open source operating system for routers and firewalls based on FreeBSD. The workstation runs Windows 10. 
+
+In order to finish this lab I had to do the following steps:
+1. [[ Connect the firewall to both my LAN and the WAN in vSphere| vSphere]] 
+2. [[ Power on the firewall | vSphere]]
+3. [[ Assign the LAN and WAN interfaces in pfSense | pfSesnse]]
+4. [[ Assign IP addresses for both interfaces and an upstream gateway in pfSense | pfSense]]
+5. [[ Connect the Windows 10 workstation to the LAN in vSphere | vSphere]]
+6. [[ Power on the Windows 10 VM | vSphere]]
+7. [[ Change the host-name on the Windows 10 system to include my name | Windows 10]]
+8. [[ Set up a new local administrator account on the Windows 10 system | Windows 10]]
+9. [[ Assign an IP address and default gateway on the Windows 10 system | Windows 10]]
+10. [[ Use the pfSense web GUI to finish setting up the firewall through the Windows 10 system | pfSense]]
