@@ -5,7 +5,7 @@ Windows 10 is Microsoft's last generation operating system. It is still commonly
 ## Changing The Hostname
 First, open the file explorer. Right click This PC then click Properties. Click Change Settings then click the change button that is right next to To Rename This Computer. Enter your new hostname. Once complete restart your system.
 
-## Adding a new local Administrator
+## Adding a New Local Administrator
 Press the Windows key then type lusrmgr.msc then hit enter. select the Users folder on the left. Right click a blank spot in the center of the window then click New User. Enter a username, password, and description, then change any additional settings with the checkboxes. To make the user an administrator, right click it in the lusrmgr.msc window the click properties. In the new window, click Member Of then Add. In the text box enter HOSTNAME\Administrator where HOSTNAME is your system's hostname. 
 
 ## Assigning an IP Address and Default Gateway 
