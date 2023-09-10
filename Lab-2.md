@@ -1,0 +1,1 @@
+In this lab we connected and configured our own Microsoft Active Directory Domain server. From here on out we will use this server to manage our network's domain.
