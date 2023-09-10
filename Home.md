@@ -1,6 +1,7 @@
 Welcome to my SYS-255 Tech Journal! In this course, we are currently learning all about building and managing small enterprise networks in the best way you can: by building and managing our own small enterprise networks!
 
-[[vSphere Remote Access Spot Check]]
+# Labs and Assignments
 
-[[Lab 1]]<br>
-[[Lab 2]]
+* [[vSphere Remote Access Spot Check]]
+* [[Lab 1]]<br>
+* [[Lab 2]]
