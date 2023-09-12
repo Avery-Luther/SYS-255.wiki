@@ -10,3 +10,11 @@ Press the Windows key then type lusrmgr.msc then hit enter. select the Users fol
 
 ## Assigning an IP Address and Default Gateway 
 Press the Windows Key then search for Network and Sharing Center. Once there click Change Adapter Settings. Right click the adapter that you want to change the IP address of, then click properties. Double click Internet Protocol Version 4. Check the Use The Following IP Addresses circle then Enter your IP address, subnet mask, and default gateway. For this lab also use the default gateway address for the DNS server. Don't forget to click OK. 
+
+## Testing Functionality
+Open a new PowerShell window and use the following commands to test various changes to your system.
+* whoami - Used to check what user you are logged in as.
+* hostname - Will show the host name of the system.
+* ping \*IP ADDRESS\* - Used to test if you and a different system can communicate over the network.
+* ipconfig - Will show your network configurations. Use /all to see more information like your MAC address.
+* nslookup - Used to test DNS records.
