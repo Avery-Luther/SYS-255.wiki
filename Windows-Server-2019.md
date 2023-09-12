@@ -5,7 +5,7 @@ After logging into the system as an administrator, launch the Server Manager app
 ## Configuring IP Addresses
 After logging into the system as an administrator, launch the Server Manager app in the start menu. Click Local Server, then in the properties menu, click on the current IP address of the interface that you want to configure. If you haven't configured an IP address yet or are using DHCP, click on IPv4 address assigned by DHCP. In the new window, right-click the interface that you want to configure, then click Properties. Double-click on Internet Protocol Version 4 (TCP/IPv4). In the last window, assign your IP address, subnet mask, and default gateway. If the server is currently being used as an Active Directory Domain server, use the preferred DNS server of 127.0.0.1 (Your local address). If you are in the process of setting up your Active Directory Domain server, use your preferred DNS as your preferred DNS (in these labs use 10.0.5.2 or the pfSense Firewall).
 ## Testing Network Functionality 
-See [[Windows 10 | Windows 10]]
+See [[Windows 10 | Windows 10#Testing Functionality]] because the process is the same. 
 # Active Directory
 ## Assigning The Active Directory Domain Server Role
 After logging into the system as an administrator, launch the Server Manager app in the start menu. In the upper right of the window, click Manage, then Add Roles and Features. Click Next three times, then under Server Roles check the Active Directory Domain Services box. When asked click Add Features. Click through to the confirmation, confirm the choices, and choose to restart the destination server. 
