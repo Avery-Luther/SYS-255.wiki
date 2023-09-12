@@ -1,13 +1,23 @@
 # \*UNDER CONSTRUCTION\*
 Windows Server 2019 is Microsoft's last-gen server operating system. In our labs, we will be using it to control DNS and Active Directory. 
-
-# Networking
+# Initial Configuration
+## Changing The Hostname
+After logging into the system as an administrator, launch the Server Manager app in the start menu. Click Local Server, then in the properties menu, click on the current hostname. In the new window, click Change. Enter your new hostname and apply it. Make any additional changes that need to be made and restart the system. If you are using this system as a domain controller, change the hostname before assigning the role Active Directory Domain Server role.
 ## Configuring IP Addresses
-After logging into the system as an administrator, launch the Server manager app in the start menu. Click Local Server, then in the properties menu, click on the current IP address of the interface that you want to configure. If you haven't configured an IP address yet or are using DHCP, click on IPv4 address assigned by DHCP. In the new window, right click the interface that you want to configure, then click Properties. Double click on Internet Protocol Version 4 (TCP/IPv4). In the last window, assign your IP address, subnet mask, and default gateway. If the server is currently being used as a Active Directory Domain server, use the preferred DNS server of 127.0.0.1 (Your local address). If you are in the process of setting up your Active Direcory Domain server, use your preferred DNS as your Preferred DNS (in these labs use 10.0.5.2 or the pfSense Firewall).
-
+After logging into the system as an administrator, launch the Server Manager app in the start menu. Click Local Server, then in the properties menu, click on the current IP address of the interface that you want to configure. If you haven't configured an IP address yet or are using DHCP, click on IPv4 address assigned by DHCP. In the new window, right-click the interface that you want to configure, then click Properties. Double-click on Internet Protocol Version 4 (TCP/IPv4). In the last window, assign your IP address, subnet mask, and default gateway. If the server is currently being used as an Active Directory Domain server, use the preferred DNS server of 127.0.0.1 (Your local address). If you are in the process of setting up your Active Directory Domain server, use your preferred DNS as your preferred DNS (in these labs use 10.0.5.2 or the pfSense Firewall).
+## Testing Network Functionality 
+See [[Windows 10 | Windows 10]]
 # Active Directory
-
+## Assigning The Active Directory Domain Server Role
+After logging into the system as an administrator, launch the Server Manager app in the start menu. In the upper right of the window, click Manage, then Add Roles and Features. Click Next three times, then under Server Roles check the Active Directory Domain Services box. When asked click Add Features. Click through to the confirmation, confirm the choices, and choose to restart the destination server. 
+## Promoting To A Domain Controller 
+After assigning the Active Directory Domain Server role and assigning a hostname to the server, click the flag in the upper right corner of the server manager app. Click Promote this server to domain controller, then assign a new forest with a root domain name of your choice. Click next and assign a DSRM password. The DSRM password is for restoring your directory in the case of an emergency. Click through the rest of the menu as no other settings need to be changed right now. When the system is done promoting the server, restart it and log back in with your domain administrator credentials.
+## Creating New Users
+After logging into the system as an administrator, launch the Server Manager app in the start menu. Click AD DS, then select your server. Right-click it then click Active Directory Users and Computers. Under your server, right click Users then under New click User. enter your user's information, then click next. Assign them a password, change the password settings that need to be changed then click finish.
+## Assigning Users To Groups 
+After logging into the system as an administrator, launch the Server Manager app in the start menu. Click AD DS, then select your server. Right-click it then click Active Directory Users and Computers. Under your server, find
 # DNS
 ## Adding a Reverse Lookup Zone
-
+To save time, before you add any DNS records you need to make a reverse lookup zone. Before you continue, ensure the server is already an AD Domain Controller. After logging into the system as an administrator, launch the Server Manager app in the start menu. Go to the DNS menu and select your server. Right-click it then go to DNS manager. Under your server, right-click Reverse Lookup Zones, then click New Zone. Click through the menu until you can't. Enter your network ID (In these labs it's 10.0.5), then click through to the end of the wizard. 
 ## Adding a DNS Record
+Before you continue, ensure the server is already an AD Domain Controller. After logging into the system as an administrator, launch the Server Manager app in the start menu. Go to the DNS menu and select your server. Right-click it then go to DNS manager. Under your server and find Forward Lookup Zones, find the folder with the same name as your domain and right-click it. Select New Host (A or AAAA) then enter the name that you want to give that host and the associated IP address. Make sure that the Create associated pointer (PTR) record is checked then click Add host.
