@@ -11,7 +11,7 @@ Press the Windows key then type lusrmgr.msc then hit enter. select the Users fol
 ## Assigning an IP Address and Default Gateway 
 Press the Windows Key then search for Network and Sharing Center. Once there click Change Adapter Settings. Right click the adapter that you want to change the IP address of, then click properties. Double click Internet Protocol Version 4. Check the Use The Following IP Addresses circle then Enter your IP address, subnet mask, and default gateway. For this lab also use the default gateway address for the DNS server. Don't forget to click OK. 
 
-## Joining The System to an Active Directory Domain
+## Joining an Active Directory Domain
 As an Administrator, open the file explorer, right click this PC then click properties. Under Computer name, domain, and workgroup settings, click change settings. Now, click change than select the Domain Check box and enter the domain name you wish to join. You will be prompted for administrator credentials, use an Active Directory Domain Admin account. DO NOT USE A LOCAL ADMIN ACCOUNT BECAUSE IT WILL NOT WORK. Restart the computer and your system is not a part of the domain.
 ## Testing Functionality
 Open a new PowerShell window and use the following commands to test various changes to your system.
