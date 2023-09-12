@@ -1,4 +1,3 @@
-# \*UNDER CONSTRUCTION\*
 Windows Server 2019 is Microsoft's last-gen server operating system. In our labs, we will be using it to control DNS and Active Directory. 
 # Initial Configuration
 ## Changing The Hostname
@@ -13,9 +12,9 @@ After logging into the system as an administrator, launch the Server Manager app
 ## Promoting To A Domain Controller 
 After assigning the Active Directory Domain Server role and assigning a hostname to the server, click the flag in the upper right corner of the server manager app. Click Promote this server to domain controller, then assign a new forest with a root domain name of your choice. Click next and assign a DSRM password. The DSRM password is for restoring your directory in the case of an emergency. Click through the rest of the menu as no other settings need to be changed right now. When the system is done promoting the server, restart it and log back in with your domain administrator credentials.
 ## Creating New Users
-After logging into the system as an administrator, launch the Server Manager app in the start menu. Click AD DS, then select your server. Right-click it then click Active Directory Users and Computers. Under your server, right click Users then under New click User. enter your user's information, then click next. Assign them a password, change the password settings that need to be changed then click finish.
+After logging into the system as an administrator, launch the Server Manager app in the start menu. Click AD DS, then select your server. Right-click it then click Active Directory Users and Computers. Under your server, right-click Users then under New click User. enter your user's information, then click next. Assign them a password, change the password settings that need to be changed then click finish.
 ## Assigning Users To Groups 
-After logging into the system as an administrator, launch the Server Manager app in the start menu. Click AD DS, then select your server. Right-click it then click Active Directory Users and Computers. Under your server, find
+After logging into the system as an administrator, launch the Server Manager app in the Start Menu. Click AD DS, then select your server. Right-click it then click Active Directory Users and Computers. Under your server and Users, select the user account that you want to add to a group. Right-click the user then click properties. In the new window click the Member Of tab then click Add. Type the name of the group that you want to add the user to into the box (for example in lab 2: Domain Admins) then click OK in both this window and the User Properties window.
 # DNS
 ## Adding a Reverse Lookup Zone
 To save time, before you add any DNS records you need to make a reverse lookup zone. Before you continue, ensure the server is already an AD Domain Controller. After logging into the system as an administrator, launch the Server Manager app in the start menu. Go to the DNS menu and select your server. Right-click it then go to DNS manager. Under your server, right-click Reverse Lookup Zones, then click New Zone. Click through the menu until you can't. Enter your network ID (In these labs it's 10.0.5), then click through to the end of the wizard. 
