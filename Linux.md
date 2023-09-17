@@ -1,8 +1,8 @@
 Linux is an open-source operating system kernel developed by Linus Torvalds in 1991. The title Linux has since expanded to cover a variety of operating systems that use it as their kernel known as distributions. In this class, we are using the distribution CentOS, a branch of Red Hat, as a DHCP server.
-#Access
-##Local
+# Access
+## Local
 After powering the machine on, use your desired credentials to log into the system. When typing your password you will notice that the characters you are typing are not appearing on the screen. Your keyboard is not broken, that is done just to hide your password.
-##SSH
+## SSH
 SSH stands for Secure SHell and is used to securely access Linux systems remotely through a command line. In these labs, you will use your Windows 10 workstation to access the DHCP server via SSH. Open a command prompt and enter "ssh USERNAME@IPADDRESS" but use the username of the user that you would like to access on the Linux system and the IP address of the Linux system. If successful you will be prompted for a password. When typing your password you will notice that the characters you are typing are not appearing on the screen. Your keyboard is not broken, that is done just to hide your password.
 # Configuration
 ## Network and Host Name Configuration
