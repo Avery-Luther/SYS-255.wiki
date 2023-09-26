@@ -1,0 +1,1 @@
+For this assignment I had to restrict the root user's access to SSH into my dhcp server. To do this I modified the /etc/ssh/sshd_config file by appending the string "DenyUsers    root" to the end of the file. 
