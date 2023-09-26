@@ -43,3 +43,5 @@ The CentOS has a built in firewall just like Windows does but sometimes it can g
 Run the command "firewall-cmd --add-service=%service name% --permanent" as root then run "firewall-cmd --reload" as root. This will allow all of the traffic for that particular service through the firewall. The --permanent flag will keep the changes even after a reboot. We reload the firewall after the configuration change to allow the changes to take place.
 ## Listing All Firewall Rules
 Simply run the command "firewall-cmd --list-all" as root.
+
+# Permissions
