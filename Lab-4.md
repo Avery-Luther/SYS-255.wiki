@@ -9,3 +9,5 @@ In this lab, we turned our CentOS virtual machine into a DHCP server. To do this
 * [[Modify the DHCP configuration file to change the default and maximum lease time|DHCP]]
 * [[Restart the DHCPD deamon|Linux#Deamons]]
 * [[Renew the lease on wks01|Windows 10##Renewing a DHCP lease]]
+
+For deliverable 5 we were asked to look into three different items related to DHCP. I looked into three different DHCP messages that we haven't discussed yet which can be found on the [[DHCP]] page.
