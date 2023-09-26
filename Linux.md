@@ -22,3 +22,24 @@ The cd command does not burn CDs, it changes directories. Simply type cd then th
 The chmod command is used to modify file permissions. Say you write a bash script to automate changing your MAC address. You need to give that script the permissions to execute before you can execute it. Chmod can do that. To do that you would use the command "sudo chmod +rwx macchanger.sh". The rwx means read write execute.
 ## nano
 The utility nano is used to edit text files. To use it simply type "nano" followed by the file name. 
+
+# Managing Software
+To manage software on linux, unlike Windows systems, you use what is known as a package manager. A package manager installs, manages, and uninstalls software packages. In these labs we will be using the yum package manager which is the default on CentOS systems. Other package managers include apt and pacman.
+## Installing software 
+To install a package using yum, simply run the command "yum install %package name%" and when asked to confirm select y. Its that easy. The package manager will go find the package and install it on your system in a matter of seconds. 
+
+# Deamons
+A deamon is a system service that runs in the background on a Linux system. On CentOS, deamons are controlled using the systemctl command.
+## Starting Deamons
+To start a deamon use the command "systemctl start %deamon name%" as root. For example, you could start the dhcpd deamon with the command "sudo systemctl start dhcpd". 
+## Configuring Deamons to Run at Boot
+Oftentimes you want a deamon to start at boot so you don't have to start all of your server's services manually. To do this, simply run the command "systemctl enable %deamon name%" as root. For example, in lab 4 I ran "sudo systemctl enable dhcpd" to automatically start the DHCP service at startup.
+## Restarting a Deamon
+Sometimes in order for changes to a service's configuration to take effect, the service has to restart. To do this run the command "systemctl restart %service name%" as root. 
+
+# Firewall
+The CentOS has a built in firewall just like Windows does but sometimes it can get in the way. In our environment we need to allow DHCP traffic through the firewall. 
+## Allowing a Service
+Run the command "firewall-cmd --add-service=%service name% --permanent" as root then run "firewall-cmd --reload" as root. This will allow all of the traffic for that particular service through the firewall. The --permanent flag will keep the changes even after a reboot. We reload the firewall after the configuration change to allow the changes to take place.
+## Listing All Firewall Rules
+Simply run the command "firewall-cmd --list-all" as root.
