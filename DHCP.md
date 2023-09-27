@@ -9,7 +9,7 @@ DHCP stands for Dynamic Host Configuration protocol. It is used to configure var
 * Inform - Sent when a client already has a manually configured IP address, but wants other information like a DNS server provided by a DHCP server.
 
 # Configuration
-All of the DHCP configurations that we need to change for these labs are found in the /etc/dhcp/dhcpd.conf file. Use a text editor like [[Vim]] to modify it.
+All of the DHCP configurations that we need to change for these labs are found in the /etc/dhcp/dhcpd.conf file. Use a text editor like [[Vim]] to modify it. If you want to learn more about how the config file works, run the man command on it.
 ## Comments
 All lines starting with a \# are a comment and will be ignored by the program.
 ## Main configuration file
