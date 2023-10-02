@@ -23,3 +23,5 @@ Open a new PowerShell window and use the following commands to test various chan
 * ping \*IP ADDRESS\* - Used to test if you and a different system can communicate over the network.
 * ipconfig - Will show your network configurations. Use /all to see more information like your MAC address.
 * nslookup - Used to test DNS records.
+* gpupdate - Will update group policy settings with the /force option.
+* gpresult - Used to show group policy membership.
