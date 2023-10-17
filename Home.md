@@ -9,3 +9,4 @@ Welcome to my SYS-255 Tech Journal! In this course, we are currently learning al
 * [[Lab 4]]
 * [[Securing SSH]]
 * [[Lab 5]]
+* [[Lab 6]]
