@@ -9,6 +9,9 @@ SSH stands for Secure SHell and is used to securely access Linux systems remotel
 Once logged in, run the command "nmtui" as root. From here on use the arrow keys and enter to navigate the menus. Select Edit a connection the the interface that you want to edit. Under IPv4 select manual then click show. Under Addresses click add then enter your IP address with the subnet mask like so: "xxx.xxx.xxx.xxx/xx". Select gateway and DNS server in the same way and enter the IP addresses without the subnet mask. Select Search domains then enter your domain name (in my case that would be avery.local). When done click OK then back. Once you are at the home screen for the utility, click Activate a connection, then select your interface. Once you are back at the home screen click Set hostname. Enter your desired hostname (for these labs it is dhcp01-avery) then select OK. After you are done configuring your settings click OK then log out and back in again. All of your network settings should be updated.
 ## Users and Groups 
 To add a new user, use the useradd command as root like so "useradd USERNAME". To change its password, use the passwd command like so "passwd USERNAME". To give it permission to use sudo, add it to the wheel group with this command "usermod -aG wheel USERNAME". 
+## Windows Domain Joining
+SURPRISE!!! It's 2023 and you can now join Linux boxes to Active Directory Domains! To do this we use a tool called realmd. To install it install the realmd package along with samba, samba-common, oddjob, oddjob-mkhomedir, and sssd. Once installed use the "realm join --user=%domain-user@domain-name% domain-name" command as root to join it. You can then use the command "realm list" to see all of the realms (Realm is Linux for domain) that you are a part of. After joining the box to the domain you can log into the box as a domain user.
+
 # Basic Commands
 ## sudo
 Sudo will run the command that follows it as the root user. It can also be used to temporarily elevate you to the root user with the -i flag. 
@@ -40,7 +43,7 @@ Sometimes in order for changes to a service's configuration to take effect, the 
 # Firewall
 The CentOS has a built in firewall just like Windows does but sometimes it can get in the way. In our environment we need to allow DHCP traffic through the firewall. 
 ## Allowing a Service
-Run the command "firewall-cmd --add-service=%service name% --permanent" as root then run "firewall-cmd --reload" as root. This will allow all of the traffic for that particular service through the firewall. The --permanent flag will keep the changes even after a reboot. We reload the firewall after the configuration change to allow the changes to take place.
+Run the command "firewall-cmd --add-service=%service name% --permanent" as root then run "firewall-cmd --reload" as root. Example: http or https to open ports 80 or 443. This will allow all of the traffic for that particular service through the firewall. The --permanent flag will keep the changes even after a reboot. We reload the firewall after the configuration change to allow the changes to take place.
 ## Listing All Firewall Rules
 Simply run the command "firewall-cmd --list-all" as root.
 
