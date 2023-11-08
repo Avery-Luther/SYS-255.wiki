@@ -25,6 +25,8 @@ The cd command does not burn CDs, it changes directories. Simply type cd then th
 The chmod command is used to modify file permissions. Say you write a bash script to automate changing your MAC address. You need to give that script the permissions to execute before you can execute it. Chmod can do that. To do that you would use the command "sudo chmod +rwx macchanger.sh". The rwx means read write execute.
 ## nano
 The utility nano is used to edit text files. To use it simply type "nano" followed by the file name. 
+## cp
+The cp command copies files from one directory to another. Type the command then the file you want to copy followed by the directory you wish to copy it too. If you need to copy a directory with multiple sub-directories, use the -r flag to specify recursion. 
 
 # Managing Software
 To manage software on linux, unlike Windows systems, you use what is known as a package manager. A package manager installs, manages, and uninstalls software packages. In these labs we will be using the yum package manager which is the default on CentOS systems. Other package managers include apt and pacman.
