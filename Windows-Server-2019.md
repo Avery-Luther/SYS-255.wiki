@@ -1,3 +1,5 @@
+# NOTICE: THIS PAGE WILL NOT BE MAINTAINED AFTER THE END OF THIS SEMESTER!
+## For an updated Windows Server 2019 wiki visit [[this page on my master tech journal|https://github.com/Avery-Luther/tech-journal/wiki/Windows-Server-2019]].
 Windows Server 2019 is Microsoft's last-gen server operating system. In our labs, we will be using it to control DNS and Active Directory. 
 # Initial Configuration
 ## Changing The Hostname
